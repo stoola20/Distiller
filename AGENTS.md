@@ -23,7 +23,9 @@ Distiller 是個人社群知識收集系統。手動收集 Instagram、Facebook�
 - **內容抓取**：App 端抓取（YT 逐字稿、網頁正文用 Jina Reader、OG 標籤），登入牆的 IG/FB 走批次上傳圖檔或（未來）Mac agent
 - **延後**（回歸時才引入 server）：電子報（Resend）、YouTube 監控、OpenClaw IG/FB 巡邏（Mac Mini）、Notion 同步
 
-## 專案結構
+## 專案結構（規劃）
+
+`ios/` 目前只有 Xcode 專案骨架，Features、Processing 等目錄還沒有程式；`openclaw/` 尚未建立。
 
 ```
 distiller/
@@ -55,7 +57,7 @@ distiller/
 
 ## 開發階段
 
-目前在 **Sprint 1（iOS-first 重定義）— 打通核心管道**。
+專案目前閒置，功能尚未開始開發。恢復時從 **Sprint 1（iOS-first）— 打通核心管道** 開始。
 
 Sprint 1 的目標：在 App 用 `PhotosPicker` 批次上傳圖檔（書頁或圖文貼文截圖）→ `ClaudeAPIProcessor` 一次 multimodal 呼叫 → 六欄位結果存進 SwiftData → Feed 看到中文摘要。零外部依賴，模擬器/實機可端對端測。
 
